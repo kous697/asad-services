@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASAD - Aides aux Services Administratifs à Distance</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f8f9fa;
+      color: #2b2b2b;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+    nav {
+      background-color: #004080;
+      text-align: center;
+      padding: 0.7rem 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: 500;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      line-height: 1.6;
+    }
+    h2 {
+      color: #003366;
+      border-left: 4px solid #0073e6;
+      padding-left: 10px;
+    }
+    form {
+      background-color: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin: 3rem auto;
+    }
+    form h3 {
+      color: #003366;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 0.8rem;
+      margin: 0.5rem 0 1rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-family: inherit;
+    }
+    button {
+      background-color: #004080;
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+      margin-right: 10px;
+    }
+    button:hover {
+      background-color: #0059b3;
+    }
+    .success {
+      display: none;
+      background-color: #d4edda;
+      color: #155724;
+      padding: 1rem;
+      border-radius: 6px;
+      border: 1px solid #c3e6cb;
+      margin-top: 1rem;
+      text-align: center;
+    }
+    .rendezvous {
+      text-align: center;
+      margin: 3rem 0;
+    }
+    .rendezvous a {
+      background-color: #004080;
+      color: white;
+      padding: 1rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .rendezvous a:hover {
+      background-color: #0059b3;
+    }
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ASAD</h1>
+    <p>Aides aux Services Administratifs à Distance</p>
+  </header>
+
+  <nav>
+    <a href="#services">Nos services</a>
+    <a href="#accompagnement">Accompagnement</a>
+    <a href="#etrangers">Aide aux étrangers</a>
+    <a href="#tarifs">Tarifs</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="services">
+    <h2>Accompagnement administratif complet à distance</h2>
+    <p>
+      ASAD propose un service d’accompagnement administratif personnalisé auprès des principales administrations françaises :
+      <strong>CAF, CPAM, impôts, préfecture, URSSAF</strong>, et bien d’autres.
+    </p>
+    <p>
+      Nous prenons en charge la <strong>constitution</strong>, le <strong>suivi</strong> et la <strong>mise à jour</strong> de vos dossiers administratifs,
+      afin de vous faciliter la vie et de vous faire gagner du temps.
+    </p>
+  </section>
+
+  <section id="accompagnement">
+    <h2>Un soutien humain et accessible à tous</h2>
+    <p>
+      Nous proposons un accompagnement spécifique aux personnes rencontrant des difficultés avec les démarches en ligne,
+      que ce soit à cause de la barrière de la langue, d’une maîtrise limitée des outils numériques ou d’un manque de temps.
+    </p>
+    <p>
+      Chaque demande est traitée avec écoute, clarté et bienveillance, pour que vous puissiez avancer sans stress.
+    </p>
+  </section>
+
+  <section id="etrangers">
+    <h2>Une aide dédiée aux ressortissants étrangers</h2>
+    <p>
+      ASAD propose également une aide personnalisée aux personnes étrangères, notamment originaires du
+      <strong>Maghreb (Algérie, Tunisie, Maroc)</strong>, pour les guider dans leurs démarches administratives en France,
+      les informer sur leurs droits et les aider à mieux comprendre le fonctionnement des institutions françaises.
+    </p>
+  </section>
+
+  <section id="tarifs">
+    <h2>Tarifs & Horaires</h2>
+    <p><strong>Accompagnement administratif à distance – 30 € / heure</strong></p>
+    <ul>
+      <li>L’analyse de la demande et la vérification des documents nécessaires</li>
+      <li>La constitution complète du dossier</li>
+      <li>Le suivi de la demande jusqu’à réception de la réponse de l’administration</li>
+      <li>Une assistance par téléphone pour toute explication complémentaire</li>
+    </ul>
+    <p><strong>Heures d’ouverture :</strong><br>
+      Lundi – Vendredi : 09h00 – 11h15<br>
+      Samedi – Dimanche : Fermé
+    </p>
+  </section>
+
+  <section id="contact">
+    <form id="asadForm" action="https://formspree.io/f/xqakwlpy" method="POST">
+      <h3>Contactez-nous</h3>
+      <label for="name">Nom complet</label>
+      <input type="text" id="name" name="name" placeholder="Votre nom" required />
+      <label for="email">Adresse e-mail</label>
+      <input type="email" id="email" name="_replyto" placeholder="Votre e-mail" required />
+      <label for="subject">Objet de la demande</label>
+      <select id="subject" name="subject" required>
+        <option value="">Sélectionnez une option</option>
+        <option value="CAF">CAF</option>
+        <option value="CPAM">CPAM</option>
+        <option value="Impôts">Impôts</option>
+        <option value="Préfecture">Préfecture</option>
+        <option value="URSSAF">URSSAF</option>
+        <option value="Autre">Autre</option>
+      </select>
+      <label for="message">Votre message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Expliquez votre demande..." required></textarea>
+      <div style="text-align: center;">
+        <button type="submit">Envoyer</button>
+      </div>
+      <div class="success" id="successMessage">✅ Merci, votre message a bien été envoyé !</div>
+    </form>
+  </section>
+
+  <div class="rendezvous">
+    <a href="mailto:asad.serviceinfo@gmail.com?subject=Demande%20de%20rendez-vous%20avec%20ASAD">Prendre rendez-vous</a>
+    <p>Prendre rendez-vous avec ASAD pour un accompagnement personnalisé</p>
+  </div>
+
+  <footer>
+    &copy; 2025 ASAD - Aides aux Services Administratifs à Distance. Tous droits réservés.
+  </footer>
+
+  <script>
+    const form = document.getElementById('asadForm');
+    const successMessage = document.getElementById('successMessage');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      const response = await fetch(form.action, {
+        method: form.method,
+        body: data,
+        headers: { 'Accept': 'application/json' }
+      });
+      if (response.ok) {
+        successMessage.style.display = 'block';
+        form.reset();
+      }
+    });
+  </script>
+</body>
+</html>
